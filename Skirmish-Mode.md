@@ -23,3 +23,5 @@ To create a Skirmish game, make sure you have at least one valid Skirmish deck. 
 ![](https://i.imgur.com/7FbiijQ.png)
 
 Skirmish games currently appear in the same game list as Stronghold games, and are identified by both a [SKIRMISH] tag, as well as a blue background in the game list.  Again, this is in an attempt to reduce people accidentally joining the wrong format.
+
+![](https://i.imgur.com/hbrOdgM.png)
