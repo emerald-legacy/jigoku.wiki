@@ -2,7 +2,7 @@
 
 ## Skirmish Decks
 
-Playing a Skirmish game requires its own decks. Skirmish decks cannot be used in Stronghold games, and Skirmish decks cannot be used in Skirmish games.  This is to hopefully eliminate people joining the wrong type of game.
+Playing a Skirmish game requires its own decks. Skirmish decks cannot be used in Stronghold games, and Stronghold decks cannot be used in Skirmish games.  This is to reduce people joining the wrong type of game.
 
 To pick which format your deck is for, there is now a dropdown in the Deck Editor.
 ![](https://i.imgur.com/LI8UMTg.png)
